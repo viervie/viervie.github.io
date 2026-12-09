@@ -1,0 +1,55 @@
+baseURL: "https://viervie.github.io/"
+locale: "zh-CN"
+title: "VIE HOME"
+theme: "hugo-PaperMod"
+
+defaultContentLanguage: zh
+hasCJKLanguage: true
+
+enableRobotsTXT: true
+
+buildDrafts: false
+
+pagination:
+    pagerSize: 8
+
+params:
+    env: production
+    author: "VIE"
+    description: "个人笔记小站"
+    defaultTheme: auto
+
+    ShowReadingTime: true
+    ShowShareButtons: true
+    ShowPostNavLinks: true
+    ShowBreadCrumbs: true
+    ShowCodeCopyButtons: true
+
+    ShowToc: true
+    TocOpen: false
+
+homeInfoParams:
+    Title: "欢迎来到VIE的博客"
+    Content: "这里记录我的技术探索与日常思考"
+
+socialIcons:
+    - name: github
+      url: "https://github.com/viervie"
+
+menu:
+    main:
+        - identifier: archives
+          name: 归档
+          url: /archives/
+          weight: 10
+
+        - identifier: search
+          name: 搜索
+          url: /search/
+          weight: 20
+
+outputs:
+    home:
+        - HTML
+        - RSS
+        - JSON
