@@ -1,7 +1,7 @@
 baseURL: "https://viervie.github.io/"
 locale: "zh-CN"
 title: "VIE HOME"
-theme: "hugo-PaperMod"
+theme: "hugo-theme-reimu"
 
 defaultContentLanguage: zh
 hasCJKLanguage: true
